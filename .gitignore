@@ -1,0 +1,53 @@
+# Environment variables (contains API keys!)
+.env
+.env.local
+.env.*.local
+
+# Cache files
+friday/response_cache.json
+
+# Personal/local AI data
+Context.md
+friday/config.json
+friday/memory.json
+friday/habits.json
+friday/metrics.json
+friday/reminders.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Audio files
+*.wav
+*.mp3
+output.wav
+input.wav
+bella.mp3
+
+# Archives
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
